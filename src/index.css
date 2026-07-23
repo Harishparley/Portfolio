@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background: rgba(46, 107, 255, 0.35);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #232329;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2e6bff;
+}
+
+:focus-visible {
+  outline: 2px solid #2e6bff;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+body {
+  background-color: #0a0a0a;
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(46, 107, 255, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(255, 138, 60, 0.05), transparent 40%);
+}
+
+.container-px {
+  @apply px-6 sm:px-8 lg:px-12;
+}
+
+.section {
+  @apply py-14 sm:py-16 lg:py-20;
+}
+
+.eyebrow {
+  @apply font-mono text-xs tracking-[0.2em] uppercase text-signal;
+}
+
+.h2 {
+  @apply font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-semibold tracking-tight text-ink;
+}
+
+.body-muted {
+  @apply text-muted leading-relaxed;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-signal px-6 py-3 font-medium text-white shadow-glow transition-all duration-200 hover:bg-signal-dim active:scale-[0.98];
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-white/[0.02] px-6 py-3 font-medium text-ink transition-all duration-200 hover:border-white/20 hover:bg-white/[0.05] active:scale-[0.98];
+}
+
+.card-base {
+  @apply rounded-2xl border border-line bg-card/80 shadow-card backdrop-blur-sm transition-shadow duration-300;
+}
+
+.card-lift {
+  @apply transition-all duration-300 ease-out hover:-translate-y-1 hover:border-white/15 hover:shadow-card-lifted;
+}

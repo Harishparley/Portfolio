@@ -30,7 +30,7 @@ export const timeline = [
     description: 'Integrated OpenAI and Gemini APIs into applications, working on OCR pipelines and prompt-engineered document intelligence workflows.',
   },
   {
-    year: '2025 — Now',
+    year: '2026',
     title: 'B.Tech Graduate, Full Stack & AI Integration Developer',
     type: 'Achievement',
     description: 'Graduated and now building business websites, MERN applications, and AI-powered products for clients — with a focus on measurable business outcomes.',

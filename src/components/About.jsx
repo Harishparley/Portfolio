@@ -18,7 +18,7 @@ function ProfilePhoto() {
       <div className="aspect-square overflow-hidden rounded-2xl border border-line bg-card shadow-card">
         {!failed ? (
           <img
-            src="/profile/harish.jpg"
+            src="/profile/harish.png"
             alt="Harish Parley — Full Stack & AI Integration Developer"
             className="h-full w-full object-cover"
             onError={() => setFailed(true)}

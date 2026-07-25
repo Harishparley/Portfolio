@@ -1,92 +1,122 @@
 export const projects = [
   {
-    id: 'quicksell',
-    index: '01',
-    name: 'QuickSell',
-    category: 'Hyper-Local P2P Marketplace',
-    tagline: 'A two-sided marketplace with real-time negotiation, built like a real product.',
-    problem:
-      'Local second-hand selling in most cities still runs through unstructured WhatsApp groups and classifieds — no location filtering, no in-app negotiation, no trust layer between buyer and seller.',
-    solution:
-      'Built a full MERN marketplace where sellers list items with photos and location, buyers discover listings nearby, and both sides negotiate in a real-time chat thread tied to that specific listing — not a generic inbox.',
-    features: [
-      'Location-based listing discovery with filters',
-      'Real-time buyer–seller chat scoped per listing (Socket.io)',
-      'Image uploads and optimization via Cloudinary',
-      'Auth, listing management, and status tracking (available/sold)',
-    ],
-    challenges:
-      'Chat needed to survive reconnects and stay isolated per conversation. Solved with a room-per-listing socket architecture and optimistic UI updates, so a dropped connection on mobile data doesn\'t lose or duplicate messages.',
-    result:
-      'A working two-sided marketplace loop — list, discover, negotiate, transact — the same core mechanic behind products like OLX or Facebook Marketplace, built solo end to end.',
-    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io', 'Cloudinary'],
-    tier: 'Full Product',
-    investment: 'Projects like this typically run ₹70,000–₹1,20,000 depending on features.',
-    image: '/projects/quicksell.png',
-    demoUrl: '',
-    githubUrl: '',
-    color: 'forge',
-  },
+  id: 'crafted-smile-dental',
+  index: '01',
+  name: 'Crafted Smile Dental Clinic',
+  category: 'Healthcare Business Website',
+  tagline: 'A premium digital experience that turns website visitors into appointment bookings.',
+  problem:
+    'Many dental clinics rely only on Google Maps, social media, and phone calls, making it difficult for patients to explore treatments, understand pricing, build trust, and book appointments conveniently online.',
+  solution:
+    'Designed and developed a premium, responsive dental clinic website that showcases treatments, doctors, testimonials, modern facilities, and an integrated appointment booking experience — helping clinics establish credibility while converting visitors into patients.',
+  features: [
+    'Online appointment booking with validation',
+    'Treatment showcase with pricing and detailed information',
+    'Interactive before & after smile transformation gallery',
+    'Doctor profiles, testimonials, FAQs, location, and contact integration',
+  ],
+  challenges:
+    'The biggest challenge was balancing a premium healthcare aesthetic with excellent usability. Built smooth animations, elegant section transitions, and a clean information hierarchy so users can quickly find treatments and book appointments without overwhelming the interface.',
+  result:
+    'Delivered a modern clinic website that strengthens patient trust, improves online visibility, and creates a seamless journey from discovering the clinic to scheduling an appointment.',
+  stack: [
+    'React',
+    'TypeScript',
+    'Tailwind CSS',
+    'Framer Motion',
+    'TanStack Start',
+    'Vite'
+  ],
+  tier: 'Premium Business Website',
+  investment:
+    'Premium healthcare websites with appointment booking and modern UI typically range from ₹40,000–₹80,000 depending on customization and integrations.',
+  image: '/projects/crafted-smile-dental.png',
+  demoUrl: 'https://crafted-smiles-clinic.vercel.app/',
+  githubUrl: '',
+  color: 'signal',
+},
   {
-    id: 'ai-project',
-    index: '02',
-    name: 'AI Document Intelligence',
-    category: 'AI-Powered Application',
-    tagline: 'OCR plus LLM reasoning, turning scanned paperwork into structured, usable data.',
-    problem:
-      'Businesses still process scanned invoices, forms, and receipts by hand. Raw OCR text alone is too noisy and unstructured to use directly in a workflow.',
-    solution:
-      'Layered prompt-engineered OpenAI/Gemini passes on top of raw OCR output — one pass corrects and structures the extracted text, a second validates it against expected fields — before handing a clean, editable result to the user.',
-    features: [
-      'OCR extraction on uploaded/scanned documents',
-      'LLM-based structuring and field validation',
-      'Prompt pipelines tuned for consistent, repeatable output',
-      'Human-in-the-loop review before data is finalized',
-    ],
-    challenges:
-      'Raw OCR output is inconsistent across document formats. Fixed with a two-pass prompt design: extract-and-correct, then structure-and-validate, instead of asking one prompt to do everything at once.',
-    result:
-      'A repeatable pattern for the AI integration work businesses actually pay for — unstructured documents in, structured data out — cutting manual entry effort significantly on repetitive document types.',
-    stack: ['React', 'Node.js', 'OpenAI API', 'Gemini API', 'OCR'],
-    tier: 'Full Product + AI',
-    investment: 'AI-integrated builds like this typically run ₹60,000–₹1,00,000+, scoped to which AI feature you need.',
-    image: '/projects/ai-document-intelligence.png',
-    demoUrl: '',
-    githubUrl: '',
-    color: 'signal',
-  },
+  id: 'Aura Beauty Lounge',
+  index: '02',
+  name: 'Aura Beauty Lounge',
+  category: 'Luxury Salon & Spa Website',
+  tagline: 'A premium digital experience that transforms salon appointments into an elegant online journey.',
+  problem:
+    'Many salons rely solely on Instagram and WhatsApp for bookings, making it difficult to manage appointments, showcase premium services, display pricing, and create a professional first impression for new customers.',
+  solution:
+    'Designed and developed a modern luxury salon website with an intuitive booking experience, premium service showcase, pricing packages, interactive gallery, stylist profiles, and seamless contact options. The platform helps salons establish a strong online presence while making it easier for customers to discover services and schedule appointments.',
+  features: [
+    'Online appointment booking with date & time selection',
+    'Premium service catalog with pricing and treatment details',
+    'Interactive salon gallery showcasing interior and transformations',
+    'Meet the stylists section with expertise and experience',
+    'Beauty packages, memberships, and seasonal offers',
+    'Customer testimonials and Google review highlights',
+    'Location, business hours, WhatsApp, and social media integration',
+    'Fully responsive luxury UI with elegant animations and micro-interactions',
+  ],
+  challenges:
+    'The biggest challenge was creating a luxury digital experience that felt premium without overwhelming users. This was achieved through clean layouts, thoughtful spacing, smooth animations, subtle glassmorphism, and carefully crafted user interactions while maintaining fast loading performance.',
+  result:
+    'A premium salon website that enhances customer trust, simplifies appointment scheduling, showcases services professionally, and provides salons with a modern digital presence capable of increasing customer engagement and conversions.',
+  stack: [
+    'Next.js',
+    'React',
+    'TypeScript',
+    'Tailwind CSS',
+    'Framer Motion',
+    'React Hook Form',
+    'Zod',
+    'Lucide React',
+  ],
+  tier: 'Premium Business Website',
+  investment:
+    'Luxury salon websites with online booking, premium UI, animations, and responsive design typically range between ₹40,000–₹80,000 depending on customization and business requirements.',
+  image: '/projects/aura-beauty-lounge.png',
+  demoUrl: '',
+  githubUrl: '',
+  color: 'rose',
+},
   {
-    id: 'wanderlust',
-    index: '03',
-    name: 'Wanderlust',
-    category: 'Full-Stack Booking Platform',
-    tagline: 'An Airbnb-style booking platform covering the full listing-to-review loop.',
-    problem:
-      'Demonstrating full MERN capability needs more than CRUD — it needs a realistic, multi-entity data model (listings, bookings, reviews, users) handled cleanly under one UI.',
-    solution:
-      'Built a complete stay-booking platform: hosts create and manage listings, guests search and book, and a review system closes the loop — all on a normalized MongoDB schema instead of a flattened, single-collection shortcut.',
-    features: [
-      'Full CRUD listing management for hosts',
-      'Review and rating system',
-      'Map-based location search',
-      'Session-based authentication and authorization',
-    ],
-    challenges:
-      'Keeping the UI uncluttered against a genuinely relational data model. Solved by normalizing the schema in MongoDB and only ever surfacing the fields a given screen actually needs.',
-    result:
-      'A production-shaped reference for full-stack ability: real data modeling, real auth, and a UI that doesn\'t buckle once the data gets complex.',
-    stack: ['MongoDB', 'Express', 'React', 'Node.js'],
-    tier: 'Full Product',
-    investment: 'Full-stack platforms with this much data complexity typically run ₹70,000–₹1,10,000.',
-    image: '/projects/wanderlust.png',
-    demoUrl: '',
-    githubUrl: '',
-    color: 'signal',
-  },
+  id: 'azure-haven-resort',
+  index: '03',
+  name: 'Azure Haven Resort',
+  category: 'Luxury Hospitality Website',
+  tagline: 'A premium resort experience designed to inspire bookings before guests even arrive.',
+  problem:
+    'Luxury resorts depend heavily on first impressions, yet many rely on outdated websites that fail to showcase the property atmosphere, amenities, and guest experience. Visitors often leave without exploring rooms or making a reservation.',
+  solution:
+    'Designed and developed a premium hospitality website that combines immersive visuals, elegant storytelling, room showcases, and a streamlined reservation flow — helping guests confidently move from inspiration to booking.',
+  features: [
+    'Luxury room and suite showcase with detailed information',
+    'Online reservation inquiry and booking experience',
+    'Amenities, dining, spa, and activity sections',
+    'Interactive gallery, testimonials, location map, and contact integration',
+  ],
+  challenges:
+    'Creating a cinematic luxury experience while maintaining excellent performance. Achieved this through carefully crafted animations, immersive hero transitions, responsive layouts, and a clean content hierarchy that guides visitors naturally toward making a reservation.',
+  result:
+    'Delivered a premium hospitality website that strengthens the resort online presence, builds guest confidence, and provides a seamless digital journey from discovery to reservation.',
+  stack: [
+    'React',
+    'TypeScript',
+    'Tailwind CSS',
+    'Framer Motion',
+    'GSAP',
+    'Vite'
+  ],
+  tier: 'Premium Business Website',
+  investment:
+    'Luxury hospitality websites with booking experiences and premium UI typically range from ₹50,000–₹1,00,000 depending on integrations and custom functionality.',
+  image: '/projects/azure-haven-resort.png',
+  demoUrl: 'https://azure-haven-resort.vercel.app/',
+  githubUrl: '',
+  color: 'ocean',
+},
   {
-    id: 'premium-gym',
+    id: 'IronEdge Gym',
     index: '04',
-    name: 'Premium Gym Website',
+    name: 'IronEdge Gym',
     category: 'Business Website',
     tagline: 'A conversion-first business site built around one job: get the trial sign-up.',
     problem:
@@ -107,14 +137,14 @@ export const projects = [
     tier: 'Starter Business Website',
     investment: 'This is the tier a ₹20,000–₹50,000 budget typically covers — a focused, single-funnel business site, not a full application.',
     image: '/projects/premium-gym.png',
-    demoUrl: '',
-    githubUrl: '',
+    demoUrl: 'https://ironedgefit.vercel.app/',
+    githubUrl: 'https://github.com/Harishparley/Gym_website',
     color: 'forge',
   },
   {
-    id: 'cafe-website',
+    id: 'Velvet Brew Cafe',
     index: '05',
-    name: 'Cafe Website',
+    name: 'Velvet Brew Cafe',
     category: 'Business Website · Food & Beverage',
     tagline: 'A warm, visual-first site built to get a cafe found on Google and walked into.',
     problem:
@@ -137,38 +167,43 @@ export const projects = [
     image: '/projects/cafe-website.png',
     status: 'upcoming',
     expectedCompletion: 'Launching this week',
-    demoUrl: '',
-    githubUrl: '',
+    demoUrl: 'https://velvet-brew-cafe-harish.vercel.app/',
+    githubUrl: 'https://github.com/Harishparley/Velvet_brew-cafe',
     color: 'forge',
   },
+
   {
-    id: 'spicecraft-restaurant',
-    index: '06',
-    name: 'SpiceCraft Restaurant',
-    category: 'Business Website · Restaurant',
-    tagline: 'A full-service restaurant site built to handle menu, reservations, and first impressions in one place.',
-    problem:
-      'SpiceCraft needed a professional web presence that matches the quality of the dining experience — one that lets customers browse the full menu, understand the restaurant\'s identity, and reach out for reservations without relying on phone calls alone.',
-    solution:
-      'Building a multi-section site — menu, about/story, gallery, and reservations — structured so a first-time visitor to the site can go from "discovering the restaurant" to "sending a reservation inquiry" in a few clicks.',
-    features: [
-      'Full menu with categories and pricing',
-      'Reservation / inquiry form',
-      'Restaurant story and photo gallery',
-      'Mobile-first, fast-loading design',
-    ],
-    challenges:
-      'Restaurant sites often try to do too much at once. Keeping the structure disciplined — one primary action (reservation inquiry) per page, everything else supporting that goal instead of competing with it.',
-    result:
-      'In progress — full case study and live link will be added once the project ships.',
-    stack: ['React', 'Tailwind CSS', 'Framer Motion'],
-    tier: 'Starter Business Website',
-    investment: 'This is the tier a ₹20,000–₹50,000 budget typically covers — a focused, single-funnel business site, not a full application.',
-    image: '/projects/spicecraft-restaurant.png',
-    status: 'upcoming',
-    expectedCompletion: 'Launching this week',
-    demoUrl: '',
-    githubUrl: '',
-    color: 'signal',
-  },
+  id: 'chai-culture',
+  index: '06',
+  name: 'Chai Culture',
+  category: 'Landing Page · Café Brand',
+  tagline: 'A premium single-page landing experience crafted to turn first-time visitors into loyal customers.',
+  problem:
+    'Many local cafés rely only on Instagram or Google Maps, making it difficult to communicate their atmosphere, menu, and brand identity through a professional digital experience. Customers often have no dedicated place to discover the café before visiting.',
+  solution:
+    'Designed a modern, single-page landing website that captures the café’s warmth and personality through immersive visuals, elegant animations, and a clear information flow — allowing visitors to discover the menu, location, ambience, and brand story in one seamless experience.',
+  features: [
+    'Premium animated hero section with immersive visuals',
+    'Signature drinks and featured menu showcase',
+    'Brand story, ambience, and customer experience sections',
+    'Location, business hours, and social media integration',
+  ],
+  challenges:
+    'The challenge was creating a memorable premium experience within a single-page layout. Carefully balanced typography, spacing, smooth animations, and visual storytelling to keep visitors engaged while maintaining excellent loading performance.',
+  result:
+    'Delivered a visually engaging landing page that strengthens the café’s online identity, builds customer confidence, and encourages visitors to explore the café in person.',
+  stack: [
+    'React',
+    'Tailwind CSS',
+    'Framer Motion',
+    'Vite'
+  ],
+  tier: 'Premium Landing Page',
+  investment:
+    'Premium landing pages for cafés and local businesses typically range from ₹15,000–₹30,000 depending on branding, animations, and customization.',
+  image: '/projects/chai-culture.png',
+  demoUrl: 'https://chaiculturelanding.vercel.app/',
+  githubUrl: '',
+  color: 'amber',
+},
 ]

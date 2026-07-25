@@ -60,12 +60,7 @@ export const services = [
     description: 'Interfaces that hold up perfectly from a 5-inch phone to an ultrawide monitor.',
     benefits: ['Mobile-first build process', 'Cross-browser testing', 'Touch-optimized interactions'],
   },
-  {
-    icon: Gauge,
-    title: 'Performance Optimization',
-    description: 'Faster load times and smoother interactions for existing applications.',
-    benefits: ['Lighthouse score improvements', 'Asset & bundle optimization', 'Core Web Vitals focus'],
-  },
+
   {
     icon: LayoutDashboard,
     title: 'Custom Admin Dashboards',

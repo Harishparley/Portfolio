@@ -49,7 +49,7 @@ export default function ProjectModal({ project, onClose }) {
               <img
                 src={project.image}
                 alt={`${project.name} screenshot`}
-                className="h-56 w-full border-b border-line object-cover object-top"
+                 className="h-64 w-full border-b border-line object-cover object-top sm:h-96"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none'
                 }}

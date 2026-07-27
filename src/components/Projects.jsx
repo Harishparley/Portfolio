@@ -15,7 +15,7 @@ function ProjectThumb({ project }) {
       : 'border-signal/30 bg-signal-soft text-signal'
 
   return (
-    <div className={`relative flex h-44 items-start justify-between overflow-hidden border-b border-line bg-gradient-to-br p-5 ${tint}`}>
+    <div className={`relative flex h-64 items-start justify-between overflow-hidden border-b border-line bg-gradient-to-br p-5 ${tint}`}>
       {showImage && (
         <>
           <img
@@ -74,12 +74,12 @@ export default function Projects() {
                   )}
                   <p className="mt-2 text-sm leading-relaxed text-muted">{project.tagline}</p>
 
-                  <div className="mt-4 rounded-lg border border-line bg-white/[0.015] p-3.5">
+                  {/* <div className="mt-4 rounded-lg border border-line bg-white/[0.015] p-3.5">
                     <p className="text-xs leading-relaxed text-muted">
                       <span className="font-medium text-ink/80">Problem: </span>
                       {project.problem.length > 110 ? project.problem.slice(0, 110) + '…' : project.problem}
                     </p>
-                  </div>
+                  </div> */}
 
                   <div className="mt-5 flex flex-wrap gap-2">
                     {project.stack.slice(0, 4).map((t) => (
@@ -92,9 +92,9 @@ export default function Projects() {
                     ))}
                   </div>
 
-                  <p className="mt-4 text-xs text-muted">
+                  {/* <p className="mt-4 text-xs text-muted">
                     <span className="text-mint">$</span> {project.investment}
-                  </p>
+                  </p> */}
 
                   <div className="mt-6 flex items-center gap-4 border-t border-line pt-5 font-mono text-xs uppercase tracking-wider">
                     <span className="inline-flex items-center gap-1 text-signal">

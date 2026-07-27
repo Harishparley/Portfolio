@@ -72,8 +72,8 @@ export const projects = [
   tier: 'Premium Business Website',
   investment:
     'Luxury salon websites with online booking, premium UI, animations, and responsive design typically range between ₹40,000–₹80,000 depending on customization and business requirements.',
-  image: '/projects/aura-beauty-lounge.png',
-  demoUrl: '',
+  image: '/projects/aura-beauty-lounge1.png',
+  demoUrl: 'https://aura-beauty-launge.vercel.app/',
   githubUrl: '',
   color: 'rose',
 },

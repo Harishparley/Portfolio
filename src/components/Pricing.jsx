@@ -5,7 +5,7 @@ import Reveal from './Reveal.jsx'
 const tiers = [
   {
     name: 'Starter Website',
-    price: '₹20,000 – ₹40,000',
+    price: '$250 – $500',
     tagline: 'A focused, professional site for a local business or personal brand.',
     bestFor: 'Shops, clinics, salons, consultants, personal portfolios',
     includes: [
@@ -21,7 +21,7 @@ const tiers = [
   },
   {
     name: 'Growth Application',
-    price: '₹45,000 – ₹80,000',
+    price: '$550 – $950',
     tagline: 'A custom site or small application with real backend logic.',
     bestFor: 'Businesses needing bookings, listings, dashboards, or a database',
     includes: [
@@ -36,7 +36,7 @@ const tiers = [
   },
   {
     name: 'Full Product + AI',
-    price: '₹85,000 – ₹1,50,000+',
+    price: '$1,000 – $1,800+',
     tagline: 'A complete MERN application, with AI integrated where it earns its place.',
     bestFor: 'Startups, full products, workflow automation with OpenAI/Gemini/OCR',
     includes: [

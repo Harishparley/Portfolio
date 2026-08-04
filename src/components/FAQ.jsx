@@ -7,7 +7,7 @@ import Reveal from './Reveal.jsx'
 const faqs = [
   {
     q: 'What kind of project budget do you typically work with?',
-    a: 'Projects run from ₹20,000 for a focused business website up to ₹1,50,000+ for a full-stack application with AI integration. See the Investment section above for exact tiers — a ₹20k–50k budget covers a real, complete Starter website, not a stripped-down version of something bigger.',
+    a: 'Projects run from $250 for a focused business website up to $1,800+ for a full-stack application with AI integration. See the Investment section above for exact tiers — a $250 – $500 budget covers a real, complete Starter website, not a stripped-down version of something bigger.',
   },
   {
     q: 'Will there be extra charges beyond the quoted price?',

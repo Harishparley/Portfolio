@@ -35,7 +35,7 @@ export default function Footer() {
               <a href="https://linkedin.com/in/harishparley" target="_blank" rel="noreferrer" className="rounded-lg border border-line p-2 text-muted hover:text-ink hover:border-white/20">
                 <Linkedin size={16} />
               </a>
-              <a href="mailto:harish.parley@example.com" className="rounded-lg border border-line p-2 text-muted hover:text-ink hover:border-white/20">
+              <a href="mailto:harishparleyhp@gmail.com" className="rounded-lg border border-line p-2 text-muted hover:text-ink hover:border-white/20">
                 <Mail size={16} />
               </a>
             </div>
@@ -70,7 +70,7 @@ export default function Footer() {
           <div>
             <h4 className="font-mono text-xs uppercase tracking-wider text-muted">Get in Touch</h4>
             <ul className="mt-4 space-y-2.5 text-sm text-muted">
-              <li>harish.parley@example.com</li>
+              <li>harishparleyhp@gmail.com</li>
               <li>India · Remote-friendly</li>
               <li>
                 <button onClick={() => scrollTo('contact')} className="mt-1 text-signal hover:underline">
@@ -83,7 +83,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-line pt-6 sm:flex-row">
           <p className="text-xs text-muted">© {new Date().getFullYear()} Harish Parley. All rights reserved.</p>
-          <p className="font-mono text-xs text-muted">Built with React, Tailwind CSS &amp; Framer Motion</p>
+          {/* <p className="font-mono text-xs text-muted">Built with React, Tailwind CSS &amp; Framer Motion</p> */}
         </div>
       </div>
     </footer>

@@ -66,15 +66,15 @@ export default function Contact() {
           title="Let's build something worth shipping"
           description="Have a project in mind, or an opening on your team? Send a message and I'll reply within 24–48 hours."
         />
-        <p className="mt-3 max-w-2xl text-sm text-muted">
+        {/* <p className="mt-3 max-w-2xl text-sm text-muted">
           Client testimonials will appear here as current projects wrap up — in the
           meantime, the case studies above show the reasoning behind every result.
-        </p>
+        </p> */}
 
         <div className="mt-10 grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
           <Reveal className="flex flex-col gap-5">
             <a
-              href="mailto:harish.parley@example.com"
+              href="mailto:harishparleyhp@gmail.com"
               className="card-base flex items-center gap-4 p-6 transition-colors hover:border-white/20"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-signal-soft text-signal">
@@ -82,7 +82,7 @@ export default function Contact() {
               </div>
               <div>
                 <div className="text-sm text-muted">Email</div>
-                <div className="font-medium text-ink">harish.parley@example.com</div>
+                <div className="font-medium text-ink">harishparleyhp@gmail.com</div>
               </div>
             </a>
 
@@ -176,10 +176,10 @@ export default function Contact() {
                   onChange={handleChange}
                   className="w-full rounded-lg border border-line bg-white/[0.02] px-4 py-3 text-sm text-ink focus:border-signal"
                 >
-                  <option>₹20,000 – ₹40,000</option>
-                  <option>₹45,000 – ₹80,000</option>
-                  <option>₹85,000 – ₹1,50,000+</option>
-                  <option>Not sure yet</option>
+                  <option className="bg-[#0A0A0A] text-white">$250 – $500</option>
+                  <option className="bg-[#0A0A0A] text-white">$550 – $950</option>
+                  <option className="bg-[#0A0A0A] text-white">$1,000 – $1,800+</option>
+                  <option className="bg-[#0A0A0A] text-white">Not sure yet</option>
                 </select>
                 <p className="mt-1.5 text-xs text-muted">
                   Every range gets a real, honest answer — there's no minimum project size.

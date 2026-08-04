@@ -4,6 +4,7 @@ export const projects = [
   index: '01',
   name: 'Crafted Smile Dental Clinic',
   category: 'Healthcare Business Website',
+  label: 'Concept Project',
   tagline: 'A premium digital experience that turns website visitors into appointment bookings.',
   problem:
     'Many dental clinics rely only on Google Maps, social media, and phone calls, making it difficult for patients to explore treatments, understand pricing, build trust, and book appointments conveniently online.',
@@ -18,7 +19,7 @@ export const projects = [
   challenges:
     'The biggest challenge was balancing a premium healthcare aesthetic with excellent usability. Built smooth animations, elegant section transitions, and a clean information hierarchy so users can quickly find treatments and book appointments without overwhelming the interface.',
   result:
-    'Delivered a modern clinic website that strengthens patient trust, improves online visibility, and creates a seamless journey from discovering the clinic to scheduling an appointment.',
+    'A self-initiated build to demonstrate a production-ready clinic website — from booking flow to conversion-focused structure.',
   stack: [
     'React',
     'TypeScript',
@@ -29,7 +30,7 @@ export const projects = [
   ],
   tier: 'Premium Business Website',
   investment:
-    'Premium healthcare websites with appointment booking and modern UI typically range from ₹40,000–₹80,000 depending on customization and integrations.',
+    'Premium healthcare websites with appointment booking and modern UI typically range from $550–$950 depending on customization and integrations.',
   image: '/projects/crafted-smile-dental.png',
   demoUrl: 'https://crafted-smiles-clinic.vercel.app/',
   githubUrl: '',
@@ -40,6 +41,7 @@ export const projects = [
   index: '02',
   name: 'Aura Beauty Lounge',
   category: 'Luxury Salon & Spa Website',
+  label: 'Concept Project',
   tagline: 'A premium digital experience that transforms salon appointments into an elegant online journey.',
   problem:
     'Many salons rely solely on Instagram and WhatsApp for bookings, making it difficult to manage appointments, showcase premium services, display pricing, and create a professional first impression for new customers.',
@@ -58,7 +60,7 @@ export const projects = [
   challenges:
     'The biggest challenge was creating a luxury digital experience that felt premium without overwhelming users. This was achieved through clean layouts, thoughtful spacing, smooth animations, subtle glassmorphism, and carefully crafted user interactions while maintaining fast loading performance.',
   result:
-    'A premium salon website that enhances customer trust, simplifies appointment scheduling, showcases services professionally, and provides salons with a modern digital presence capable of increasing customer engagement and conversions.',
+    'A self-initiated build exploring how a luxury salon brand translates into a booking-first digital experience.',
   stack: [
     'Next.js',
     'React',
@@ -71,7 +73,7 @@ export const projects = [
   ],
   tier: 'Premium Business Website',
   investment:
-    'Luxury salon websites with online booking, premium UI, animations, and responsive design typically range between ₹40,000–₹80,000 depending on customization and business requirements.',
+    'Luxury salon websites with online booking, premium UI, animations, and responsive design typically range between $550–$950 depending on customization and business requirements.',
   image: '/projects/aura-beauty-lounge1.png',
   demoUrl: 'https://aura-beauty-launge.vercel.app/',
   githubUrl: '',
@@ -82,6 +84,7 @@ export const projects = [
   index: '03',
   name: 'Azure Haven Resort',
   category: 'Luxury Hospitality Website',
+  label: 'Concept Project',
   tagline: 'A premium resort experience designed to inspire bookings before guests even arrive.',
   problem:
     'Luxury resorts depend heavily on first impressions, yet many rely on outdated websites that fail to showcase the property atmosphere, amenities, and guest experience. Visitors often leave without exploring rooms or making a reservation.',
@@ -96,7 +99,7 @@ export const projects = [
   challenges:
     'Creating a cinematic luxury experience while maintaining excellent performance. Achieved this through carefully crafted animations, immersive hero transitions, responsive layouts, and a clean content hierarchy that guides visitors naturally toward making a reservation.',
   result:
-    'Delivered a premium hospitality website that strengthens the resort online presence, builds guest confidence, and provides a seamless digital journey from discovery to reservation.',
+    'A self-initiated build exploring how a cinematic, high-end hospitality brand translates into a conversion-focused site.',
   stack: [
     'React',
     'TypeScript',
@@ -107,45 +110,19 @@ export const projects = [
   ],
   tier: 'Premium Business Website',
   investment:
-    'Luxury hospitality websites with booking experiences and premium UI typically range from ₹50,000–₹1,00,000 depending on integrations and custom functionality.',
+    'Luxury hospitality websites with booking experiences and premium UI typically range from $600–$1,200 depending on integrations and custom functionality.',
   image: '/projects/azure-haven-resort.png',
   demoUrl: 'https://azure-haven-resort.vercel.app/',
   githubUrl: '',
   color: 'ocean',
 },
-  {
-    id: 'IronEdge Gym',
-    index: '04',
-    name: 'IronEdge Gym',
-    category: 'Business Website',
-    tagline: 'A conversion-first business site built around one job: get the trial sign-up.',
-    problem:
-      'Most local fitness businesses run on outdated, slow, template-based websites that don\'t convert visitors into trial members.',
-    solution:
-      'Designed and built a fast, mobile-first site structured around a single funnel — plans, trainers, and schedule all leading to one clear trial sign-up path, instead of competing calls-to-action.',
-    features: [
-      'Membership plan comparison',
-      'Trainer profiles and class schedule',
-      'Lead-capture form wired for follow-up',
-      'Sub-2-second load time on mobile',
-    ],
-    challenges:
-      'The brief wanted a strong visual identity without sacrificing speed. Kept animation to entrance reveals only and optimized/lazy-loaded every image so the heavy visual direction didn\'t cost load time.',
-    result:
-      'A credible, agency-grade web presence for a local business, built to be judged on trial sign-ups rather than just visual polish.',
-    stack: ['React', 'Tailwind CSS', 'Framer Motion'],
-    tier: 'Starter Business Website',
-    investment: 'This is the tier a ₹20,000–₹50,000 budget typically covers — a focused, single-funnel business site, not a full application.',
-    image: '/projects/premium-gym.png',
-    demoUrl: 'https://ironedgefit.vercel.app/',
-    githubUrl: 'https://github.com/Harishparley/Gym_website',
-    color: 'forge',
-  },
+ 
   {
     id: 'Velvet Brew Cafe',
-    index: '05',
+    index: '04',
     name: 'Velvet Brew Cafe',
     category: 'Business Website · Food & Beverage',
+    label: 'Concept Project',
     tagline: 'A warm, visual-first site built to get a cafe found on Google and walked into.',
     problem:
       'Most neighborhood cafes are discovered by word of mouth or Instagram alone — no dedicated site means no Google presence, no easy way to check the menu or hours before visiting, and no professional first impression for a new customer.',
@@ -163,7 +140,7 @@ export const projects = [
       'In progress — full case study and live link will be added once the project ships.',
     stack: ['React', 'Tailwind CSS', 'Framer Motion'],
     tier: 'Starter Business Website',
-    investment: 'This is the tier a ₹20,000–₹50,000 budget typically covers — a focused, single-funnel business site, not a full application.',
+    investment: 'This is the tier a $250–$600 budget typically covers — a focused, single-funnel business site, not a full application.',
     image: '/projects/cafe-website.png',
     status: 'upcoming',
     expectedCompletion: 'Launching this week',
@@ -172,11 +149,42 @@ export const projects = [
     color: 'forge',
   },
 
+   {
+    id: 'IronEdge Gym',
+    index: '05',
+    name: 'IronEdge Gym',
+    category: 'Business Website',
+    label: 'Concept Project',
+    tagline: 'A conversion-first business site built around one job: get the trial sign-up.',
+    problem:
+      'Most local fitness businesses run on outdated, slow, template-based websites that don\'t convert visitors into trial members.',
+    solution:
+      'Designed and built a fast, mobile-first site structured around a single funnel — plans, trainers, and schedule all leading to one clear trial sign-up path, instead of competing calls-to-action.',
+    features: [
+      'Membership plan comparison',
+      'Trainer profiles and class schedule',
+      'Lead-capture form wired for follow-up',
+      'Sub-2-second load time on mobile',
+    ],
+    challenges:
+      'The brief wanted a strong visual identity without sacrificing speed. Kept animation to entrance reveals only and optimized/lazy-loaded every image so the heavy visual direction didn\'t cost load time.',
+    result:
+      'A self-initiated build to demonstrate a credible, agency-grade web presence for a local fitness business.',
+    stack: ['React', 'Tailwind CSS', 'Framer Motion'],
+    tier: 'Starter Business Website',
+    investment: 'This is the tier a $250–$600 budget typically covers — a focused, single-funnel business site, not a full application.',
+    image: '/projects/premium-gym.png',
+    demoUrl: 'https://ironedgefit.vercel.app/',
+    githubUrl: 'https://github.com/Harishparley/Gym_website',
+    color: 'forge',
+  },
+
   {
   id: 'chai-culture',
   index: '06',
   name: 'Chai Culture',
   category: 'Landing Page · Café Brand',
+  label: 'Concept Project',
   tagline: 'A premium single-page landing experience crafted to turn first-time visitors into loyal customers.',
   problem:
     'Many local cafés rely only on Instagram or Google Maps, making it difficult to communicate their atmosphere, menu, and brand identity through a professional digital experience. Customers often have no dedicated place to discover the café before visiting.',
@@ -191,7 +199,7 @@ export const projects = [
   challenges:
     'The challenge was creating a memorable premium experience within a single-page layout. Carefully balanced typography, spacing, smooth animations, and visual storytelling to keep visitors engaged while maintaining excellent loading performance.',
   result:
-    'Delivered a visually engaging landing page that strengthens the café’s online identity, builds customer confidence, and encourages visitors to explore the café in person.',
+    'A self-initiated build exploring how a café brand identity translates into a single-page landing experience.',
   stack: [
     'React',
     'Tailwind CSS',
@@ -200,7 +208,7 @@ export const projects = [
   ],
   tier: 'Premium Landing Page',
   investment:
-    'Premium landing pages for cafés and local businesses typically range from ₹15,000–₹30,000 depending on branding, animations, and customization.',
+    'Premium landing pages for cafés and local businesses typically range from $200–$350 depending on branding, animations, and customization.',
   image: '/projects/chai-culture.png',
   demoUrl: 'https://chaiculturelanding.vercel.app/',
   githubUrl: '',

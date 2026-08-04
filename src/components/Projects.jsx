@@ -66,12 +66,22 @@ export default function Projects() {
                       {project.tier}
                     </span>
                   </div>
-                  {project.status === 'upcoming' && (
-                    <span className="mt-2 inline-flex w-fit items-center gap-1.5 rounded-full border border-forge/30 bg-forge/10 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-forge">
-                      <span className="h-1.5 w-1.5 rounded-full bg-forge" />
-                      {project.expectedCompletion}
-                    </span>
-                  )}
+
+                  <div className="mt-2 flex flex-wrap items-center gap-2">
+                    {project.label && (
+                      <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-line bg-white/[0.03] px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-muted">
+                        <span className="h-1.5 w-1.5 rounded-full bg-muted" />
+                        {project.label}
+                      </span>
+                    )}
+                    {project.status === 'upcoming' && (
+                      <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-forge/30 bg-forge/10 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-forge">
+                        <span className="h-1.5 w-1.5 rounded-full bg-forge" />
+                        {project.expectedCompletion}
+                      </span>
+                    )}
+                  </div>
+
                   <p className="mt-2 text-sm leading-relaxed text-muted">{project.tagline}</p>
 
                   {/* <div className="mt-4 rounded-lg border border-line bg-white/[0.015] p-3.5">

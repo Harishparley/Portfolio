@@ -40,7 +40,7 @@ function TerminalLine({ line, delay }) {
 }
 
 const credibilityItems = [
-  { icon: Download, label: 'Resume', value: 'Download PDF', href: '/resume.pdf', download: true },
+  // { icon: Download, label: 'Resume', value: 'Download PDF', href: '/resume.pdf', download: true },
   { icon: MapPin, label: 'Location', value: 'India · Remote-friendly' },
   { icon: null, label: 'Availability', value: 'Open to new projects now', highlight: true },
 ]

@@ -7,11 +7,15 @@ import Reveal from './Reveal.jsx'
 const faqs = [
   {
     q: 'What kind of project budget do you typically work with?',
-    a: 'Projects run from $250 for a focused business website up to $1,800+ for a full-stack application with AI integration. See the Investment section above for exact tiers — a $250 – $500 budget covers a real, complete Starter website, not a stripped-down version of something bigger.',
+    a: 'Projects run from ₹20,000 (about $240) for a focused business website up to ₹1,50,000+ (about $1,800+) for a full-stack application with AI integration. See the Investment section above for exact tiers — a ₹20k–50k budget covers a real, complete Starter website, not a stripped-down version of something bigger.',
+  },
+  {
+    q: 'Do you work with clients outside India?',
+    a: "Yes. Payment is accepted via PayPal, Wise, or Payoneer for international clients, and pricing above includes a USD estimate alongside INR. Communication happens over whatever you already use — email, Slack, or Zoom — with async updates plus scheduled calls to cover the time zone gap across US, UK, and EU hours.",
   },
   {
     q: 'Will there be extra charges beyond the quoted price?',
-    a: 'No. The price you\'re quoted after the discovery call includes everything listed for that tier — design, build, deployment, and the stated number of revision rounds. If you ask for something outside the original scope mid-project, you\'ll be told the added cost before any extra work starts, never after.',
+    a: "No. The price you're quoted after the discovery call includes everything listed for that tier — design, build, deployment, and the stated number of revision rounds. If you ask for something outside the original scope mid-project, you'll be told the added cost before any extra work starts, never after.",
   },
   {
     q: 'How long does a typical project take?',
@@ -19,7 +23,7 @@ const faqs = [
   },
   {
     q: 'What do you need from me to get started?',
-    a: 'A clear goal for the project, any existing brand assets (logo, colors, copy if you have it), and 20–30 minutes for the discovery call. If you don\'t have brand assets yet, I can work with a simple direction instead.',
+    a: "A clear goal for the project, any existing brand assets (logo, colors, copy if you have it), and 20–30 minutes for the discovery call. If you don't have brand assets yet, I can work with a simple direction instead.",
   },
   {
     q: 'Do you only build with the MERN stack?',

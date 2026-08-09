@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { ArrowRight, Download, Github, MapPin } from 'lucide-react'
+import NetworkBackground from './NetworkBackground.jsx'
 
 const commandLines = [
   { prompt: '~/harish', cmd: 'stack --primary', output: 'React · Node.js · Express · MongoDB' },
@@ -78,7 +79,9 @@ function TiltWrapper({ children }) {
 
 export default function Hero() {
   return (
-    <section id="home" className="relative flex min-h-screen items-center overflow-hidden pt-16">
+     <section id="home" className="relative flex min-h-screen items-center overflow-hidden pt-16">
+      <NetworkBackground />
+ 
       <div className="absolute inset-0 bg-radial-glow" />
       <div
         className="absolute inset-0 opacity-[0.3]"
@@ -90,8 +93,7 @@ export default function Hero() {
         }}
       />
 
-      <div className="container-px relative mx-auto grid max-w-7xl items-center gap-16 py-24 lg:grid-cols-[1.1fr_0.9fr] lg:py-0">
-        <div>
+ <div className="container-px relative z-10 mx-auto grid max-w-7xl items-center gap-16 py-24 lg:grid-cols-[1.1fr_0.9fr] lg:py-0">        <div>
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}

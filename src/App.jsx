@@ -3,7 +3,7 @@ import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
 import Projects from './components/Projects.jsx'
 import About from './components/About.jsx'
-import Pricing from './components/Pricing.jsx'
+// import Pricing from './components/Pricing.jsx'
 import Services from './components/Services.jsx'
 import Process from './components/Process.jsx'
 import Experience from './components/Experience.jsx'
@@ -30,7 +30,7 @@ export default function App() {
         <Hero />
         <Projects />
         <About />
-        <Pricing />
+        {/* <Pricing /> */}
         <Services />
         <Process />
         <Experience />

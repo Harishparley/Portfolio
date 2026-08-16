@@ -16,7 +16,7 @@ export default function Services() {
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, i) => (
             <Reveal key={service.title} delay={Math.min((i % 3) * 0.06, 0.18)} className="group card-base card-lift p-7">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-signal-soft text-signal transition-colors group-hover:bg-forge/15 group-hover:text-forge">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-signal-soft text-signal transition-colors group-hover:bg-signal/20 group-hover:text-signal">
                 <service.icon size={20} />
               </div>
               <h3 className="mt-5 font-display text-lg font-semibold text-ink">{service.title}</h3>

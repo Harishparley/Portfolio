@@ -21,7 +21,7 @@ html {
 }
 
 ::selection {
-  background: rgba(46, 107, 255, 0.35);
+  background: rgba(201, 122, 82, 0.35);
   color: #ffffff;
 }
 
@@ -36,11 +36,11 @@ html {
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2e6bff;
+  background: #c97a52;
 }
 
 :focus-visible {
-  outline: 2px solid #2e6bff;
+  outline: 2px solid #3ecf8e;
   outline-offset: 3px;
   border-radius: 4px;
 }
@@ -48,8 +48,8 @@ html {
 body {
   background-color: #0a0a0a;
   background-image:
-    radial-gradient(circle at 15% 0%, rgba(46, 107, 255, 0.08), transparent 40%),
-    radial-gradient(circle at 85% 20%, rgba(255, 138, 60, 0.05), transparent 40%);
+    radial-gradient(circle at 15% 0%, rgba(201, 122, 82, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(62, 207, 142, 0.05), transparent 40%);
 }
 
 .container-px {
@@ -73,7 +73,7 @@ body {
 }
 
 .btn-primary {
-  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-signal px-6 py-3 font-medium text-white shadow-glow transition-all duration-200 hover:bg-signal-dim active:scale-[0.98];
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-signal px-6 py-3 font-medium text-base shadow-glow transition-all duration-200 hover:bg-signal-dim active:scale-[0.98];
 }
 
 .btn-secondary {

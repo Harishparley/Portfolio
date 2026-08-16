@@ -10,6 +10,8 @@ import Experience from './components/Experience.jsx'
 import FAQ from './components/FAQ.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
+import Grain from './components/Grain.jsx'
+import CustomCursor from './components/CustomCursor.jsx'
 
 export default function App() {
   return (
@@ -25,6 +27,8 @@ export default function App() {
       >
         Skip to content
       </a>
+      <Grain />
+<CustomCursor />
       <Navbar />
       <main id="main-content">
         <Hero />

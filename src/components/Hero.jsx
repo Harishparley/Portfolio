@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { ArrowRight, Download, Github, MapPin } from 'lucide-react'
 import NetworkBackground from './NetworkBackground.jsx'
+import MagneticButton from './MagneticButton.jsx'
+
 
 const commandLines = [
   { prompt: '~/harish', cmd: 'stack --primary', output: 'React · Node.js · Express · MongoDB' },
@@ -109,18 +111,33 @@ export default function Hero() {
             </span>
           </motion.div>
 
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="font-display text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]"
-          >
-            Full-stack developer who ships{' '}
-            <span className="bg-gradient-to-r from-signal to-forge bg-clip-text text-transparent">
-              business-ready products
-            </span>
-            , with AI built in — not bolted on
-          </motion.h1>
+         <motion.h1
+  initial="hidden"
+  animate="visible"
+  variants={{
+    visible: { transition: { staggerChildren: 0.12, delayChildren: 0.1 } },
+  }}
+  className="font-display text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[3.4rem]"
+>
+  {['Full-stack', 'developer', 'who', 'ships'].map((word, i) => (
+    <motion.span
+      key={i}
+      variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } }}
+      transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+      className="inline-block mr-3"
+    >
+      {word}
+    </motion.span>
+  ))}
+  <motion.span
+    variants={{ hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } }}
+    transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+    className="inline-block bg-gradient-to-r from-signal to-forge bg-clip-text text-transparent"
+  >
+    business-ready products
+  </motion.span>
+  , with AI built in — not bolted on
+</motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -140,6 +157,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="mt-10 flex flex-wrap items-center gap-3"
           >
+            <MagneticButton>
             <a
               href="#projects"
               className="btn-primary"
@@ -148,8 +166,11 @@ export default function Hero() {
                 document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })
               }}
             >
+              
               See the Work <ArrowRight size={16} />
             </a>
+            </MagneticButton>
+            <MagneticButton>
             <a
               href="#contact"
               className="btn-secondary"
@@ -160,6 +181,7 @@ export default function Hero() {
             >
               Start a Project
             </a>
+            </MagneticButton>
             <a
               href="https://github.com/harishparley"
               target="_blank"
